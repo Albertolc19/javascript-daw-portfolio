@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestor de noticias dinámico con manipulación del DOM</title>
+    <script src="script.js"  defer></script>
+    <link rel="stylesheet" href="css.css">
+</head>
+
+<body>
+    <h1 id="tituloPrincipal">Titulo principal</h1>
+    <label for="texto"></label>
+    <input type="text" id="textoMostrar">
+    <select id="selectorNoticias">
+        <option value="1">Noticia 1</option>
+        <option value="2">Noticia 2</option>
+        <option value="3">Noticia 3</option>
+    </select>
+    <br>
+    <hr>
+    <button onclick="cambiarTitulo()">Cambiar título</button>
+    <button onclick="modoOscuro()">Modo oscuro</button>
+    <button onclick="modoClaro()">Modo claro</button>
+    <button onclick="aumentarTamañoParrafo()">Aumentar tamaño de párrafos</button>
+    <button onclick="anadirBordes()">Bordes a noticias</button>
+    <button onclick="efetosHover()">Efecto hover títulos</button>
+    <button onclick="marcarNoticias()">Marcar las noticias</button>
+    <button id="btnDesmarcar">Desmarcar noticia</button>
+    <button onclick="ultimaHora()">Marcar Última hora</button>
+    <button onclick="resaltarUltimaHora()">Resaltar Última hora</button>
+    <button onclick="anadirNoticia()">Añadir noticia</button>
+    <button onclick="eliminarNoticia()">Eliminar noticia</button>
+    <button onclick="eliminarTodas()">Eliminar todas</button>
+    <button onclick="cambiarTituloNoticia()">Cambiar título de noticia</button>
+    <div id="contenedorNoticias">
+
+        <div class="noticia">
+            <h2>Noticia número 1</h2>
+            <p>Hoy se ha inaugurado un nuevo parque en la ciudad para que los vecinos puedan disfrutar de la naturaleza.
+            </p>
+        </div>
+
+        <div class="noticia">
+            <h2>Noticia número 2</h2>
+            <p>Un grupo de estudiantes ha desarrollado una aplicación web para mejorar la organización de las tareas
+                escolares.</p>
+        </div>
+
+        <div class="noticia">
+            <h2>Noticia número 3</h2>
+            <p>Los científicos han presentado un nuevo proyecto tecnológico que busca reducir el consumo de energía.</p>
+        </div>
+
+    </div>
+</body>
+
+</html>

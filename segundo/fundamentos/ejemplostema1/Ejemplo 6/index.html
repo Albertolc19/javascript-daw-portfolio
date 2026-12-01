@@ -1,0 +1,21 @@
+<!DOCTYPE html> 
+<html> 
+<body> 
+<h1>Cambiando el estilo de una clase</h1> 
+<p class="importante">Este párrafo es importante</p> 
+<p>Este párrafo no tiene clase</p> 
+<p class="importante">Otro párrafo importante</p> 
+<button type="button" onclick="modificarClase()"> Modificar estilo 
+</button> 
+<script> 
+function modificarClase() { 
+var destacados = document.getElementsByClassName("importante"); 
+for (var i = 0; i < destacados.length; i++) { 
+destacados[i].style.color = "green"; 
+destacados[i].style.fontSize = "20px"; 
+destacados[i].style.textDecoration = "underline"; 
+} 
+} 
+</script> 
+</body> 
+</html>

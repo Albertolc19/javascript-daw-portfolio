@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="alcance.js" defer></script>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <h1>Alcance y comportamiento de las variables en JavaScript</h1>
+    <p>Haz click en los botones para ejecutrar las distintas funciones y observa los resultados tanto en la consola como
+        en el recuadro inferior</p>
+    <button onclick="registrarAcceso()">Registrar acceso</button>
+    <button onclick="realizarOperacion()">Realizar operación</button>
+    <button onclick="configurarModoOscuro()">Configurar modo oscuro</button>
+    <div id="resultado">
+        <h1>registrarAcceso()</h1>
+        <p>Variables locales dentro de la función:</p>
+        <ul id="VaraiblesLocales">
+
+        </ul>
+        <p>Después del bloque if:</p>
+        <ul id="despuesDelIf">
+
+        </ul>
+    </div>
+    <table>
+        <thead>
+            <tr>
+                <th>Variable</th>
+                <th>Tipo</th>
+                <th>Valor actual</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr id="fila1">
+
+            </tr>
+            <tr id="fila2">
+
+            </tr>
+            <tr id="fila3">
+
+            </tr>
+        </tbody>
+    </table>
+</body>
+
+</html>

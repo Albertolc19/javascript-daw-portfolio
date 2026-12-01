@@ -1,0 +1,19 @@
+!DOCTYPE html> 
+<html> 
+<body> 
+<h1>Cambiando el estilo CSS</h1> 
+<p>Primer párrafo</p> 
+<p>Segundo párrafo</p> 
+<p>Tercer párrafo</p> 
+<button type="button" onclick="modificarEstilo()"> Modificar estilo 
+</button> 
+<script> 
+function modificarEstilo() { 
+var parrafos = document.getElementsByTagName("p"); 
+for (var i = 0; i < parrafos.length; i++) { 
+parrafos[i].style.color = "blue"; 
+parrafos[i].style.fontWeight = "bold"; 
+parrafos[i].style.backgroundColor = "lightyellow"; 
+} 
+} 
+</script> 

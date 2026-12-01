@@ -1,0 +1,20 @@
+.leida {
+    color: gray;
+    text-decoration: line-through;
+}
+
+.ratonEncima {
+    color: blue;
+}
+
+.ratonFuera {
+    color: green;
+}
+
+.ultima-hora{
+background-color: rgb(250, 187, 187);
+border:2px solid rgb(255, 132, 132);
+}
+.ultima-hora-resaltada{
+background-color: red;
+}

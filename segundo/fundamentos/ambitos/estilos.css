@@ -1,0 +1,93 @@
+
+/* Estilos generales */
+body {
+    font-family: "Times New Roman", serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 8px;
+    color: black;
+}
+
+/* Contenedor principal */
+body {
+    max-width: 655px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    border: 1px solid #d0d0d0;
+    padding: 8px;
+    box-sizing: content-box;
+}
+
+/* Título principal */
+h1 {
+    font-size: 24px;
+    margin-top: 16px;
+    margin-bottom: 18px;
+}
+
+/* Párrafo */
+p {
+    font-size: 16px;
+    margin-bottom: 16px;
+}
+
+/* Botones */
+button {
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    padding: 3px 8px;
+    margin-right: 3px;
+    cursor: pointer;
+}
+
+/* Recuadro de resultados */
+#resultado {
+    border: 1px solid #cccccc;
+    border-radius: 9px;
+    padding: 10px;
+    margin-top: 20px;
+    margin-bottom: 12px;
+}
+
+/* Título de resultados */
+#resultado h1 {
+    font-size: 18px;
+    margin-top: 20px;
+    margin-bottom: 18px;
+}
+
+/* Listas */
+ul {
+    padding-left: 40px;
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+
+/* Tabla */
+table {
+    border-collapse: collapse;
+    margin-top: 12px;
+    margin-bottom: 0;
+    width: auto;
+}
+
+/* Celdas de la tabla */
+th, td {
+    border: 1px solid #888888;
+    padding: 5px;
+    text-align: left;
+    font-size: 16px;
+}
+
+/* Cabecera de la tabla */
+th {
+    background-color: #d94b00;
+    color: white;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Filas */
+td {
+    background-color: white;
+}
